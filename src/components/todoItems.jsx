@@ -1,12 +1,12 @@
 import React from 'react'
-import Todolist from './todolist'
+import Todoitem from './todoitem'
 const TodoItems = ({todoItems}) => {
     console.log(todoItems)
 
   return (
     <div>
         {todoItems.map((todo) => (
-            <Todolist todoName={todo.name} todoDate={todo.date} />
+            <Todoitem todoName={todo.name} todoDate={todo.date} />
         ))}
     </div>
   )

@@ -1,7 +1,6 @@
 import React from 'react'
 import Header from './components/Header'
 import AddTodo from './components/addTodo'
-import Todolist from './components/todolist'
 import TodoItems from './components/todoItems'
 import 'bootstrap/dist/css/bootstrap.min.css'
 
@@ -12,6 +11,9 @@ const App = () => {
       },{
         name: "Task 2",
         date: "2024-06-02",
+      },{
+        name: "Task 3",
+        date: "2024-06-03",
       }]
   return (
     <center>
