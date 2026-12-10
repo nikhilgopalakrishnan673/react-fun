@@ -1,12 +1,12 @@
 import React from 'react'
 import Todoitem from './todoitem'
-const TodoItems = ({todoItems}) => {
+const TodoItems = ({todoItems,deleteButtonClicked}) => {
     console.log(todoItems)
 
   return (
-    <div>
+    <div className="list-group mt-4">
         {todoItems.map((todo) => (
-            <Todoitem todoName={todo.name} todoDate={todo.date} />
+            <Todoitem todoName={todo.name} todoDate={todo.date} deleteButtonClicked={deleteButtonClicked} key={todo.name} />
         ))}
     </div>
   )
